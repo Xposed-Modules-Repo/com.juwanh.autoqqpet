@@ -7,6 +7,9 @@
 <p align="center"><b>QQ 宠物，交给它照看。</b><br>
 学习、打工、冒险、喂食洗澡，按你的意思安排，在你自己的手机 QQ 里自己跑。</p>
 
+> [!IMPORTANT]
+> **后续维护**：2.2.1 是最后一版，之后不再更新。源码公开后，https://github.com/As-Care/Autoqqpet 在继续维护并持续发版。
+
 <p align="center">
   <a href="https://github.com/Xposed-Modules-Repo/com.juwanh.autoqqpet/releases/latest"><b>下载最新版</b></a>
   &nbsp;·&nbsp;
